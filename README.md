@@ -1,121 +1,184 @@
-# SL-Bank - Modern Banking Application
+# 🏦 SL-Bank – Modern Banking Application
 
-A full-stack banking application built with React.js, Spring Boot, and PostgreSQL, providing a secure and user-friendly online banking experience.
+A full-stack banking management application designed to provide users with a secure and convenient digital banking experience. The application supports account management, fund transfers, transaction tracking, card services, and currency conversion through a modern web interface.
 
-## 🚀 Features
+## ✨ Key Features
 
-### User Authentication
+### 🔐 User Authentication
 - Secure JWT-based authentication
 - User registration and login
 - Role-based access control
 
-### Account Management
-- Create and manage multiple accounts
-- View account balances and transaction history
-- Fund transfers between accounts
-- Transaction history with filtering
+### 💳 Account Management
+- Create and manage multiple bank accounts
+- View account balances
+- Track transaction history
+- Transfer funds between accounts
 
-### Card Services
+### 💰 Card Management
 - Virtual and physical card management
-- Card activation/deactivation
-- Transaction limits management
+- Card activation and deactivation
+- Transaction limit management
 
-### Exchange Rates
+### 🌍 Currency Exchange
 - Real-time currency exchange rates
-- Currency conversion
+- Currency conversion functionality
 
 ## 🛠️ Technology Stack
 
-### Frontend
-- React.js with Vite
-- React Router for navigation
-- Axios for API calls
-- Tailwind CSS for styling
-- React Icons
+| Layer | Technologies |
+|---|---|
+| Frontend | React.js, Vite, React Router |
+| Styling | Tailwind CSS |
+| API Integration | Axios |
+| Backend | Java, Spring Boot 3.x |
+| Security | Spring Security, JWT |
+| Database | PostgreSQL |
+| ORM | Spring Data JPA |
+| Build Tool | Maven |
+| Testing Tools | Postman, Insomnia |
+| Code Quality | ESLint, Prettier |
+| Version Control | Git, GitHub |
 
-### Backend
-- Spring Boot 3.x
-- Spring Security with JWT
-- Spring Data JPA
-- PostgreSQL Database
-- Maven for dependency management
+## 📁 Project Structure
 
-### Development Tools
-- Git for version control
-- Postman/Insomnia for API testing
-- ESLint and Prettier for code quality
+```text
+SL-Bank/
+│
+├── backend/
+│   ├── src/
+│   ├── pom.xml
+│   └── mvnw
+│
+├── frontend/
+│   ├── src/
+│   ├── public/
+│   └── package.json
+│
+└── README.md
+```
 
-## 🚀 Getting Started
+## ⚙️ Getting Started
+
+Follow these instructions to set up the project locally.
 
 ### Prerequisites
+
+Make sure you have installed:
+
 - Node.js (v16 or higher)
-- Java 17 or higher
+- Java JDK 17 or higher
 - PostgreSQL (v12 or higher)
 - Maven (v3.8 or higher)
 
-### Backend Setup
+### 1. Clone the Repository
 
-1. **Database Setup**
-   ```bash
-   # Create a new PostgreSQL database
-   createdb slbank
-   ```
+```bash
+git clone https://github.com/Jagruti1115/SL-Bank.git
+cd SL-Bank
+```
 
-2. **Configure Application**
-   Update the database configuration in `backend/src/main/resources/application.properties`
+### 2. Backend Setup
 
-3. **Run the application**
-   ```bash
-   cd backend
-   ./mvnw spring-boot:run
-   ```
-   The backend will be available at `http://localhost:8080`
+**Step 1: Configure PostgreSQL**
 
-### Frontend Setup
+Create a database:
 
-1. **Install dependencies**
-   ```bash
-   cd frontend
-   npm install
-   ```
+```sql
+CREATE DATABASE slbank;
+```
 
-2. **Start development server**
-   ```bash
-   npm run dev
-   ```
-   The frontend will be available at `http://localhost:5173`
+**Step 2: Configure Database Connection**
 
-## 📚 API Documentation
+Update the database credentials and connection URL in:
 
-API documentation is available at `http://localhost:8080/swagger-ui.html` after starting the backend server.
+```text
+backend/src/main/resources/application.properties
+```
+
+**Step 3: Run the Backend**
+
+```bash
+cd backend
+./mvnw spring-boot:run
+```
+
+On Windows PowerShell, use:
+
+```powershell
+.\mvnw.cmd spring-boot:run
+```
+
+Backend URL:
+
+`http://localhost:8080`
+
+### 3. Frontend Setup
+
+Open another terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend URL:
+
+`http://localhost:5173`
 
 ## 🧪 Testing
 
-### Backend Tests
+### Backend Testing
+
 ```bash
 cd backend
 ./mvnw test
 ```
 
-### Frontend Tests
+### Frontend Testing
+
 ```bash
 cd frontend
 npm test
 ```
 
+*Run the frontend test command only if the corresponding test script is configured in package.json.*
+
+## 📚 API Documentation
+
+If Swagger/OpenAPI is configured, API documentation can be accessed at:
+
+`http://localhost:8080/swagger-ui.html`
+
+## 🔒 Security Considerations
+
+- Keep database credentials outside public source code.
+- Never commit passwords, API keys, or JWT secrets.
+- Use environment variables for sensitive configuration.
+- Follow secure authentication and authorization practices.
+
 ## 🤝 Contributing
 
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
+Contributions and improvements are welcome.
+
+1. Fork the repository.
+2. Create a feature branch.
+3. Commit your changes.
+4. Push your branch.
+5. Submit a Pull Request.
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Refer to the repository's [LICENSE](LICENSE) file for licensing information.
 
-## 🙏 Acknowledgments
+## 🙏 Acknowledgements
 
-- Built with ❤️ for modern banking solutions
-- Thanks to all contributors who have helped shape this project
+This project is based on the original SL-Bank repository by [Amhar-code](https://github.com/Amhar-code/SL-Bank).
+
+Thanks to the original author and contributors for making this project available.
+
+---
+
+**Developed and maintained by [Jagruti Patil](https://github.com/Jagruti1115)**
+
